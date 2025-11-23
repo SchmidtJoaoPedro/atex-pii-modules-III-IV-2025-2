@@ -1,7 +1,6 @@
 <?php
 try {
-    // Conexão com postgress
-    // Ajuste host, dbname, usuário e senha
+    // só juste host, dbname, usuário e senha
     $db = new PDO("pgsql:host=localhost;dbname=meubanco", "meuusuario", "minhasenha");
     $db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
